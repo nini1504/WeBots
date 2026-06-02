@@ -1,0 +1,36 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.5880749665415964 0.39845833131927744 -0.7038457159984406 2.2515923380197687
+  position 0.8049282851957198 0.5407772750152625 0.9681291291235073
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  rotation 0 0 1 -2.6179953071795863
+  floorSize 3 3
+}
+E-puck {
+  hidden position_0_0 113639.37357930398
+  hidden position_0_1 124754.9292076589
+  hidden linearVelocity_0 0.055112806597838064 0.009791480769892037 1.837031869472714e-08
+  hidden angularVelocity_0 0.0015363847835100648 -0.008676623993558357 0.092044381101791
+  hidden rotation_1 0 0.9999999999999999 0 1.6841136539803654
+  hidden linearVelocity_1 0.052713171894124465 0.009365040733113363 -2.8321217676766322e-09
+  hidden angularVelocity_1 -0.4663124977935153 2.6244467905852114 0.0937655347131321
+  hidden rotation_2 0 -0.9999999999999999 0 3.9982516989645975
+  hidden linearVelocity_2 0.057425840129334486 0.010202198187485252 2.2048771042960285e-09
+  hidden angularVelocity_2 -0.5120278276660805 2.882382310448832 0.09403438052506792
+  translation 0.1061404849250639 0.00892654060270901 -6.431314421215598e-05
+  rotation -0.0008844270801700272 0.002814987573573945 -0.9999956468073751 -0.1775440147958447
+  controller "my_controller"
+}
